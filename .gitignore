@@ -1,0 +1,8 @@
+*.xclbin
+*.xo
+*.dcp
+work-obj*.cf
+__pycache__/
+*.pyc
+data/cases_20000.bin
+data/r20000_*.bin

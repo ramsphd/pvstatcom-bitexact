@@ -1,0 +1,25 @@
+tb/tb_core.vhd:103:5:@4000105ns:(report note): tb_core finished, overruns=0
+simulation finished @4000105ns
+ticks expected 400 ticks from RTL 400
+mismatching ticks 0 first None
+latency (clocks, trig->duty load) set [178, 222] ovf flag 0
+limiter ticks 66 frozen ticks 55
+tb/tb_core.vhd:103:5:@15000105ns:(report note): tb_core finished, overruns=0
+simulation finished @15000105ns
+ticks expected 1500 ticks from RTL 1500
+mismatching ticks 0 first None
+latency (clocks, trig->duty load) set [127, 178, 222] ovf flag 0
+limiter ticks 983 frozen ticks 606
+tb/tb_core.vhd:103:5:@15000105ns:(report note): tb_core finished, overruns=0
+simulation finished @15000105ns
+ticks expected 1500 ticks from RTL 1500
+mismatching ticks 0 first None
+latency (clocks, trig->duty load) set [127, 178, 222] ovf flag 0
+limiter ticks 964 frozen ticks 616
+tb/tb_core.vhd:103:5:@15000105ns:(report note): tb_core finished, overruns=0
+simulation finished @15000105ns
+ticks expected 1500 ticks from RTL 1500
+mismatching ticks 0 first None
+latency (clocks, trig->duty load) set [127, 178, 222] ovf flag 0
+limiter ticks 977 frozen ticks 606
+finished
